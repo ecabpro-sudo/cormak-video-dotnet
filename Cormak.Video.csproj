@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Version>1.0.0</Version>
+    <Authors>Cormak</Authors>
+    <Title>Cormak.Video — AI Video Generation SDK</Title>
+    <Description>Build Text to Video and Image to Video workflows in C# with Cormak. Quote a shot, submit a prompt or starting frame and retrieve an MP4 for product demos and AI filmmaking.</Description>
+    <PackageTags>cormak;ai;video;text-to-video;image-to-video;filmmaking</PackageTags>
+    <PackageProjectUrl>https://cormak.app/</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/ecabpro-sudo/cormak-video-dotnet</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageIcon>icon.png</PackageIcon>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Remove="tests/**/*.cs;example/**/*.cs" />
+    <None Update="README.md;icon.png;LICENSE" Pack="true" PackagePath="/" />
+  </ItemGroup>
+</Project>

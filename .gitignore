@@ -1,0 +1,5 @@
+bin/
+obj/
+*.nupkg
+.env
+.DS_Store
